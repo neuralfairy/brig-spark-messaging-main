@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "apex": "brigagency.com",
+  "displayName": "Brig Agency",
+  "tagline": "Marketing and business services",
+  "websiteUrl": "https://brigagency.com/",
+  "privacyUrl": "https://brigagency.com/privacy",
+  "logoUrl": "https://brigagency.com/favicon.png",
+  "faviconUrl": "https://brigagency.com/favicon.png",
+  "theme": {
+    "ink": "#18181b",
+    "brand": "#e11d48",
+    "sky": "#fff1f2",
+    "text": "#3f3f46",
+    "muted": "#71717a",
+    "line": "#e4e4e7",
+    "gradient": "linear-gradient(135deg,#18181b,#e11d48)",
+    "pageBackground": "linear-gradient(180deg,#fff1f2,#fafafa 85%)"
+  },
+  "updatedAt": "2026-12-18T16:41:38.133Z"
+}
